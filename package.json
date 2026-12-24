@@ -14,7 +14,7 @@
     "astro": "7.5.2"
   },
   "devDependencies": {
-    "wrangler": "4.175.0"
+    "wrangler": "4.176.0"
   },
   "devEngines": {
     "runtime": {
